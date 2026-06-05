@@ -1,0 +1,8 @@
+# Core math modules (dates, options, currency, portfolio)
+pytz>=2024.1
+currencyconverter>=0.5.0
+
+# Only needed for finmath.weeklys (CBOE download + yfinance enrichment)
+requests>=2.0.0
+yfinance>=0.2.40
+pandas>=2.2.0
